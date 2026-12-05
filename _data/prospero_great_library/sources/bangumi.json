@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "bangumi",
-  "fetched_at": "2026-12-03T19:29:28Z",
-  "last_success_at": "2026-12-03T19:29:28Z",
+  "fetched_at": "2026-12-05T00:54:09Z",
+  "last_success_at": "2026-12-05T00:54:09Z",
   "adapter_version": "0.1.0-alpha.6",
   "record_count": 372,
   "records": [
@@ -2283,8 +2283,8 @@
         "AAVG",
         "IOI",
         "动作冒险",
-        "游戏",
         "007",
+        "游戏",
         "PS5",
         "单机",
         "STEAM"
@@ -2308,8 +2308,8 @@
           "AAVG",
           "IOI",
           "动作冒险",
-          "游戏",
           "007",
+          "游戏",
           "PS5",
           "单机",
           "STEAM"
@@ -6741,8 +6741,8 @@
         "PC",
         "DLC",
         "RPG",
-        "赛博朋克2077",
         "科幻",
+        "赛博朋克2077",
         "ARPG",
         "2023"
       ],
@@ -6766,8 +6766,8 @@
           "PC",
           "DLC",
           "RPG",
-          "赛博朋克2077",
           "科幻",
+          "赛博朋克2077",
           "ARPG",
           "2023"
         ],
@@ -8035,8 +8035,8 @@
         "恐怖",
         "炭酸だいすき",
         "赌狗",
-        "投资",
         "2021",
+        "投资",
         "炒外汇",
         "惊悚",
         "日本"
@@ -8060,8 +8060,8 @@
           "恐怖",
           "炭酸だいすき",
           "赌狗",
-          "投资",
           "2021",
+          "投资",
           "炒外汇",
           "惊悚",
           "日本"
@@ -9709,8 +9709,8 @@
         "东方",
         "Metroidvania",
         "横版",
-        "同人游戏",
-        "STEAM"
+        "STEAM",
+        "同人游戏"
       ],
       "identifiers": {
         "bangumi_subject_id": 265119
@@ -9734,8 +9734,8 @@
           "东方",
           "Metroidvania",
           "横版",
-          "同人游戏",
-          "STEAM"
+          "STEAM",
+          "同人游戏"
         ],
         "book_category": null
       }
@@ -10930,15 +10930,15 @@
       "progress": null,
       "tags": [
         "PC",
-        "STG",
         "空战",
+        "STG",
         "STEAM",
         "VR",
         "indie",
-        "XGP",
         "2020",
+        "XGP",
         "游戏",
-        "独立"
+        "aircraft"
       ],
       "identifiers": {
         "bangumi_subject_id": 321561
@@ -10955,15 +10955,15 @@
         "platform": null,
         "subject_tags": [
           "PC",
-          "STG",
           "空战",
+          "STG",
           "STEAM",
           "VR",
           "indie",
-          "XGP",
           "2020",
+          "XGP",
           "游戏",
-          "独立"
+          "aircraft"
         ],
         "book_category": null
       }
@@ -11231,14 +11231,14 @@
       "tags": [
         "PC",
         "2K.Games",
-        "mafia",
         "ACT",
+        "mafia",
         "TPS",
-        "黑手党",
         "2KGames",
+        "黑手党",
         "2020",
-        "没有多周目必要",
-        "STEAM"
+        "STEAM",
+        "没有多周目必要"
       ],
       "identifiers": {
         "bangumi_subject_id": 306953
@@ -11256,14 +11256,14 @@
         "subject_tags": [
           "PC",
           "2K.Games",
-          "mafia",
           "ACT",
+          "mafia",
           "TPS",
-          "黑手党",
           "2KGames",
+          "黑手党",
           "2020",
-          "没有多周目必要",
-          "STEAM"
+          "STEAM",
+          "没有多周目必要"
         ],
         "book_category": null
       }
@@ -13126,9 +13126,9 @@
         "SIM",
         "2021",
         "烧脑",
-        "游戏",
         "PUZ",
-        "手搓CPU"
+        "游戏",
+        "单机游戏"
       ],
       "identifiers": {
         "bangumi_subject_id": 434205
@@ -13151,9 +13151,9 @@
           "SIM",
           "2021",
           "烧脑",
-          "游戏",
           "PUZ",
-          "手搓CPU"
+          "游戏",
+          "单机游戏"
         ],
         "book_category": null
       }
@@ -17573,8 +17573,8 @@
         "SquareEnix",
         "网游",
         "最终幻想",
-        "RPG",
         "2010",
+        "RPG",
         "Online",
         "Square-Enix"
       ],
@@ -17598,8 +17598,8 @@
           "SquareEnix",
           "网游",
           "最终幻想",
-          "RPG",
           "2010",
+          "RPG",
           "Online",
           "Square-Enix"
         ],
