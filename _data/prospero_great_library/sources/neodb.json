@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "neodb",
-  "fetched_at": "2026-12-09T03:42:26Z",
-  "last_success_at": "2026-12-09T03:42:26Z",
+  "fetched_at": "2026-12-10T07:35:44Z",
+  "last_success_at": "2026-12-10T07:35:44Z",
   "adapter_version": "0.1.0-alpha.6",
   "record_count": 155,
   "records": [
@@ -15,7 +15,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/item/doubanmovie/2026/08/23/da5df2a8-ab85-4ded-8a05-9df5d8e7d685.webp",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/841ae610-620d-4724-adbe-43cc77f248d4.jpg",
       "summary": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "status": "wishlist",
       "rating": null,
@@ -35,7 +35,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 7.7,
-        "community_rating_count": 614,
+        "community_rating_count": 616,
         "comment_text": null,
         "api_url": "/api/movie/5Sd0Dw4oPFeRC5uF64tqQ4"
       }
@@ -69,7 +69,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 8.0,
-        "community_rating_count": 902,
+        "community_rating_count": 905,
         "comment_text": null,
         "api_url": "/api/movie/0p2zNbJGVlkmWckcdSLhRL"
       }
@@ -101,7 +101,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 8.2,
-        "community_rating_count": 818,
+        "community_rating_count": 819,
         "comment_text": null,
         "api_url": "/api/movie/0U2hVLI57JJzXwpZZfwTMP"
       }
@@ -197,7 +197,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 7.6,
-        "community_rating_count": 210,
+        "community_rating_count": 209,
         "comment_text": null,
         "api_url": "/api/movie/2tqxeFKP3WQ5i7vxsaNbk5"
       }
@@ -261,7 +261,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.0,
-        "community_rating_count": 1406,
+        "community_rating_count": 1407,
         "comment_text": null,
         "api_url": "/api/movie/5VHXvvI05hLkzedOSVa4z2"
       }
@@ -275,7 +275,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/movie/2021/09/15ff8a5fed-9169-4be1-aa04-3d82f05ca462.jpg",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/b3b075f0-d3cd-4697-8a52-1284beaa085f.jpg",
       "summary": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time.",
       "status": "completed",
       "rating": null,
@@ -295,7 +295,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.3,
-        "community_rating_count": 2252,
+        "community_rating_count": 2253,
         "comment_text": null,
         "api_url": "/api/movie/6tNNgF982mcDPHXUM8Bj4K"
       }
@@ -309,7 +309,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/movie/2021/09/154db306bd-3419-4f72-9d2c-3e07fa0385c9.jpg",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/47840c35-bc7b-4fe0-8194-4af84b19dc8e.jpg",
       "summary": "The story of the miraculous evacuation of Allied soldiers from Belgium, Britain, Canada and France, who were cut off and surrounded by the German army from the beaches and harbour of Dunkirk between May 26th and June 4th 1940 during World War II.",
       "status": "completed",
       "rating": null,
@@ -327,7 +327,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.3,
-        "community_rating_count": 2170,
+        "community_rating_count": 2172,
         "comment_text": null,
         "api_url": "/api/movie/2V5JzwI8AsHEqfEYqx0pzY"
       }
@@ -361,7 +361,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.5,
-        "community_rating_count": 1845,
+        "community_rating_count": 1846,
         "comment_text": null,
         "api_url": "/api/movie/1EorKpdrqwhOPLLIeyBSWo"
       }
@@ -375,7 +375,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/item/imdb/2023/09/24/d3a73c5e-178d-4e35-a1c3-d724bdf2aa19.jpg",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/d08cbb6c-50bc-4ed0-8a19-d86fe3ba945b.jpg",
       "summary": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
       "status": "completed",
       "rating": null,
@@ -751,7 +751,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.0,
-        "community_rating_count": 898,
+        "community_rating_count": 899,
         "comment_text": null,
         "api_url": "/api/movie/5CG2tv1NzVv1MiF5K2tuET"
       }
@@ -2013,7 +2013,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.1,
-        "community_rating_count": 1791,
+        "community_rating_count": 1792,
         "comment_text": null,
         "api_url": "/api/movie/1RX2ikFCBoIpTsQPph7B7I"
       }
@@ -2341,7 +2341,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.0,
-        "community_rating_count": 2292,
+        "community_rating_count": 2293,
         "comment_text": null,
         "api_url": "/api/movie/33LWgbD3AIK7K8wSxAhtTp"
       }
@@ -2453,7 +2453,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/item/doubanmovie/2023/06/19/34056587-84cc-4d2d-a955-6dc49a8e3e95.jpg",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/d0c353bc-dfed-44ae-91bf-f4745bec8a95.jpg",
       "summary": "When his attempt to save his family inadvertently alters the future, Barry Allen becomes trapped in a reality in which General Zod has returned and there are no Super Heroes to turn to. In order to save the world that he is in and return to the future that he knows, Barry's only hope is to race for his life. But will making the ultimate sacrifice be enough to reset the universe?",
       "status": "completed",
       "rating": null,
@@ -2473,7 +2473,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.1,
-        "community_rating_count": 474,
+        "community_rating_count": 475,
         "comment_text": null,
         "api_url": "/api/movie/382W6PZc3fVQu4rkcCg83R"
       }
@@ -2507,7 +2507,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.1,
-        "community_rating_count": 1896,
+        "community_rating_count": 1897,
         "comment_text": null,
         "api_url": "/api/movie/0gp4bua6YIKKZyjBqNqCxj"
       }
@@ -4419,7 +4419,7 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/item/tmdb_movie/2023/02/07/0ffb91d4-f97c-461b-a956-4ac35845f339.jpg",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/dd8c1e7e-6cf8-46e3-83bf-185d59556ceb.jpg",
       "summary": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
       "status": "completed",
       "rating": null,
@@ -4439,7 +4439,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.6,
-        "community_rating_count": 1994,
+        "community_rating_count": 1996,
         "comment_text": null,
         "api_url": "/api/movie/25QrAoeMK1MUYpPX7Zbqaf"
       }
@@ -4473,7 +4473,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.0,
-        "community_rating_count": 2490,
+        "community_rating_count": 2491,
         "comment_text": null,
         "api_url": "/api/movie/0TedD5jkKhyavhtwJkqOxi"
       }
@@ -4505,7 +4505,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.2,
-        "community_rating_count": 1907,
+        "community_rating_count": 1908,
         "comment_text": null,
         "api_url": "/api/movie/2XVVTKOPucKGQqmmb5GaNX"
       }
@@ -4571,7 +4571,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.9,
-        "community_rating_count": 2239,
+        "community_rating_count": 2240,
         "comment_text": null,
         "api_url": "/api/movie/1QgmUXvlmFRCUuSV6GnJZg"
       }
@@ -4605,7 +4605,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.5,
-        "community_rating_count": 1947,
+        "community_rating_count": 1949,
         "comment_text": null,
         "api_url": "/api/movie/5CI5m5EoxnKbgZOzQF75tN"
       }
@@ -4673,7 +4673,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.5,
-        "community_rating_count": 1926,
+        "community_rating_count": 1927,
         "comment_text": null,
         "api_url": "/api/movie/56Z9VAwpYIGpj65EHGkoBA"
       }
@@ -4687,8 +4687,8 @@
       "alternate_titles": [],
       "year": null,
       "release_date": null,
-      "cover_url": "https://neodb.social/m/item/imdb/2025/11/07/a33756a3-308e-45aa-b653-b3682080a021.jpg",
-      "summary": "When Harry Potter's name emerges from the Goblet of Fire, he becomes a competitor in a grueling battle for glory among three wizarding schools—the Triwizard Tournament. But since Harry never submitted his name for the Tournament, who did? Now Harry must confront a deadly dragon, fierce water demons and an enchanted maze only to find himself in the cruel grasp of He Who Must Not Be Named.",
+      "cover_url": "https://neodb.social/m/item/imdb/2026/12/09/752fcc0e-b8ce-4df4-a059-43119c9b679a.jpg",
+      "summary": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
       "status": "completed",
       "rating": null,
       "progress": null,
@@ -4707,7 +4707,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.1,
-        "community_rating_count": 1772,
+        "community_rating_count": 1773,
         "comment_text": null,
         "api_url": "/api/movie/5ZD3Nli9yTkWQw9uTdUrv2"
       }
@@ -4741,7 +4741,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.7,
-        "community_rating_count": 1693,
+        "community_rating_count": 1694,
         "comment_text": null,
         "api_url": "/api/movie/29pQbA6Ht8DiEnpsgFVgWi"
       }
@@ -4775,7 +4775,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.5,
-        "community_rating_count": 1619,
+        "community_rating_count": 1621,
         "comment_text": null,
         "api_url": "/api/movie/4TsDMaWhEelk2MJHAANyLA"
       }
@@ -4809,7 +4809,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.9,
-        "community_rating_count": 1689,
+        "community_rating_count": 1691,
         "comment_text": null,
         "api_url": "/api/movie/2DJf49NMgDNJuBaNa9rlj8"
       }
