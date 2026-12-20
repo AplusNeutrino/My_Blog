@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "bangumi",
-  "fetched_at": "2026-12-19T21:13:08Z",
-  "last_success_at": "2026-12-19T21:13:08Z",
+  "fetched_at": "2026-12-20T21:31:22Z",
+  "last_success_at": "2026-12-20T21:31:22Z",
   "adapter_version": "0.1.0-alpha.6",
   "record_count": 372,
   "records": [
@@ -1170,14 +1170,14 @@
       },
       "tags": [
         "电影",
-        "欧美",
         "007",
+        "欧美",
         "动作",
         "2012年10月",
-        "特工",
-        "科幻",
         "谍战",
+        "特工",
         "美国",
+        "科幻",
         "英国"
       ],
       "identifiers": {
@@ -1195,14 +1195,14 @@
         "platform": null,
         "subject_tags": [
           "电影",
-          "欧美",
           "007",
+          "欧美",
           "动作",
           "2012年10月",
-          "特工",
-          "科幻",
           "谍战",
+          "特工",
           "美国",
+          "科幻",
           "英国"
         ],
         "book_category": null
@@ -3009,10 +3009,10 @@
         "巫师",
         "波兰",
         "Witcher",
-        "架空世界",
         "欧美",
-        "短篇集",
-        "安杰伊·萨普科夫斯基"
+        "奇幻小说",
+        "架空世界",
+        "短篇集"
       ],
       "identifiers": {
         "bangumi_subject_id": 218022
@@ -3034,10 +3034,10 @@
           "巫师",
           "波兰",
           "Witcher",
-          "架空世界",
           "欧美",
-          "短篇集",
-          "安杰伊·萨普科夫斯基"
+          "奇幻小说",
+          "架空世界",
+          "短篇集"
         ],
         "book_category": null
       }
@@ -8479,12 +8479,12 @@
         "漫画",
         "热血",
         "2000",
-        "无赖",
         "周刊少年magazine",
         "孤立せよ",
-        "人性",
-        "日本漫画",
-        "マンガ"
+        "无赖",
+        "マンガ",
+        "中篇",
+        "涯！"
       ],
       "identifiers": {
         "bangumi_subject_id": 16324
@@ -8504,12 +8504,12 @@
           "漫画",
           "热血",
           "2000",
-          "无赖",
           "周刊少年magazine",
           "孤立せよ",
-          "人性",
-          "日本漫画",
-          "マンガ"
+          "无赖",
+          "マンガ",
+          "中篇",
+          "涯！"
         ],
         "book_category": null
       }
@@ -10526,8 +10526,8 @@
       "tags": [
         "PC",
         "像素风",
-        "本地多人",
         "STG",
+        "本地多人",
         "2015",
         "STEAM",
         "ACT",
@@ -10551,8 +10551,8 @@
         "subject_tags": [
           "PC",
           "像素风",
-          "本地多人",
           "STG",
+          "本地多人",
           "2015",
           "STEAM",
           "ACT",
@@ -10881,8 +10881,8 @@
         "僵尸",
         "丧尸",
         "合作",
-        "游戏",
-        "沙盘"
+        "沙盘",
+        "游戏"
       ],
       "identifiers": {
         "bangumi_subject_id": 196558
@@ -10906,8 +10906,8 @@
           "僵尸",
           "丧尸",
           "合作",
-          "游戏",
-          "沙盘"
+          "沙盘",
+          "游戏"
         ],
         "book_category": null
       }
@@ -11826,8 +11826,8 @@
         "时间系",
         "2021",
         "indie",
-        "PUZ",
-        "解谜"
+        "解谜",
+        "PUZ"
       ],
       "identifiers": {
         "bangumi_subject_id": 338749
@@ -11851,8 +11851,8 @@
           "时间系",
           "2021",
           "indie",
-          "PUZ",
-          "解谜"
+          "解谜",
+          "PUZ"
         ],
         "book_category": null
       }
@@ -13295,8 +13295,8 @@
         "1998",
         "パイオニアLDC",
         "游戏",
-        "ps1",
-        "Galgame"
+        "“GamePlayer”",
+        "云过"
       ],
       "identifiers": {
         "bangumi_subject_id": 145972
@@ -13320,8 +13320,8 @@
           "1998",
           "パイオニアLDC",
           "游戏",
-          "ps1",
-          "Galgame"
+          "“GamePlayer”",
+          "云过"
         ],
         "book_category": null
       }
@@ -15187,8 +15187,8 @@
         "皇牌空战",
         "STG",
         "NAMCO",
-        "NBGI",
         "2004",
+        "NBGI",
         "单机",
         "游戏",
         "视频通关",
@@ -15212,8 +15212,8 @@
           "皇牌空战",
           "STG",
           "NAMCO",
-          "NBGI",
           "2004",
+          "NBGI",
           "单机",
           "游戏",
           "视频通关",
@@ -16521,8 +16521,8 @@
         "NaughtyDog",
         "ACT",
         "板砖在手天下我有",
-        "满分",
         "神作",
+        "满分",
         "TPS"
       ],
       "identifiers": {
@@ -16546,8 +16546,8 @@
           "NaughtyDog",
           "ACT",
           "板砖在手天下我有",
-          "满分",
           "神作",
+          "满分",
           "TPS"
         ],
         "book_category": null
@@ -16639,8 +16639,8 @@
         "2024",
         "横版",
         "Metroidvania",
-        "游戏",
-        "STEAM"
+        "STEAM",
+        "游戏"
       ],
       "identifiers": {
         "bangumi_subject_id": 415363
@@ -16664,8 +16664,8 @@
           "2024",
           "横版",
           "Metroidvania",
-          "游戏",
-          "STEAM"
+          "STEAM",
+          "游戏"
         ],
         "book_category": null
       }
@@ -17514,8 +17514,8 @@
         "探索",
         "PC",
         "神作",
-        "STEAM",
-        "AVG"
+        "AVG",
+        "STEAM"
       ],
       "identifiers": {
         "bangumi_subject_id": 283730
@@ -17538,8 +17538,8 @@
           "探索",
           "PC",
           "神作",
-          "STEAM",
           "AVG",
+          "STEAM",
           "世纪第一探索Game"
         ],
         "book_category": null
@@ -20617,7 +20617,7 @@
       "rating": null,
       "progress": {
         "current": 0,
-        "total": 14,
+        "total": 13,
         "unit": "episode",
         "percent": 0.0,
         "source": "bangumi"

@@ -684,6 +684,22 @@
         "from": "wishlist",
         "to": "completed"
       }
+    },
+    {
+      "id": "evt_8eddcf46ce0a1857",
+      "observed_at": "2026-12-20T21:31:22Z",
+      "local_date": "2026-12-21",
+      "entity_id": "anime:4fead54c00",
+      "category": "anime",
+      "event": "progress_changed",
+      "source": "bangumi",
+      "data": {
+        "title": "轻音少女",
+        "from": 0,
+        "to": 0,
+        "total": 13,
+        "unit": "episode"
+      }
     }
   ]
 }
