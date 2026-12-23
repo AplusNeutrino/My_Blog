@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "bangumi",
-  "fetched_at": "2026-12-22T23:00:01Z",
-  "last_success_at": "2026-12-22T23:00:01Z",
+  "fetched_at": "2026-12-23T22:53:09Z",
+  "last_success_at": "2026-12-23T22:53:09Z",
   "adapter_version": "0.1.0-alpha.6",
   "record_count": 372,
   "records": [
@@ -874,8 +874,8 @@
         "2026",
         "Galgame",
         "全年龄",
-        "STEAM",
-        "DigitalCats"
+        "DigitalCats",
+        "STEAM"
       ],
       "identifiers": {
         "bangumi_subject_id": 646525
@@ -899,8 +899,8 @@
           "2026",
           "Galgame",
           "全年龄",
-          "STEAM",
-          "DigitalCats"
+          "DigitalCats",
+          "STEAM"
         ],
         "book_category": null
       }
@@ -4780,11 +4780,11 @@
         "银魂",
         "搞笑",
         "WEB",
-        "雀魂",
         "游戏改",
+        "雀魂",
         "CM",
         "原创",
-        "BNPictures"
+        "2025年10月"
       ],
       "identifiers": {
         "bangumi_subject_id": 591455
@@ -4805,11 +4805,11 @@
           "银魂",
           "搞笑",
           "WEB",
-          "雀魂",
           "游戏改",
+          "雀魂",
           "CM",
           "原创",
-          "BNPictures"
+          "2025年10月"
         ],
         "book_category": null
       }
@@ -5043,8 +5043,8 @@
         "银他妈",
         "吐槽",
         "SUNRISE",
-        "杉田智和",
         "TV",
+        "杉田智和",
         "搞笑",
         "JUMP",
         "碎节操"
@@ -5068,8 +5068,8 @@
           "银他妈",
           "吐槽",
           "SUNRISE",
-          "杉田智和",
           "TV",
+          "杉田智和",
           "搞笑",
           "JUMP",
           "碎节操"
@@ -8479,12 +8479,12 @@
         "漫画",
         "热血",
         "2000",
+        "无赖",
         "周刊少年magazine",
         "孤立せよ",
-        "无赖",
+        "日本漫画",
         "マンガ",
-        "中篇",
-        "涯！"
+        "中篇"
       ],
       "identifiers": {
         "bangumi_subject_id": 16324
@@ -8504,12 +8504,12 @@
           "漫画",
           "热血",
           "2000",
+          "无赖",
           "周刊少年magazine",
           "孤立せよ",
-          "无赖",
+          "日本漫画",
           "マンガ",
-          "中篇",
-          "涯！"
+          "中篇"
         ],
         "book_category": null
       }
@@ -10938,7 +10938,7 @@
         "2020",
         "XGP",
         "游戏",
-        "剧情"
+        "独立"
       ],
       "identifiers": {
         "bangumi_subject_id": 321561
@@ -10963,7 +10963,7 @@
           "2020",
           "XGP",
           "游戏",
-          "剧情"
+          "独立"
         ],
         "book_category": null
       }
@@ -14047,9 +14047,9 @@
         "Xbox360",
         "ACT",
         "2010",
-        "开放世界",
         "西部沙箱",
-        "PC"
+        "PC",
+        "开放世界"
       ],
       "identifiers": {
         "bangumi_subject_id": 3504
@@ -14072,9 +14072,9 @@
           "Xbox360",
           "ACT",
           "2010",
-          "开放世界",
           "西部沙箱",
-          "PC"
+          "PC",
+          "开放世界"
         ],
         "book_category": null
       }
