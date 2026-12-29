@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "neodb",
-  "fetched_at": "2026-12-29T01:49:00Z",
-  "last_success_at": "2026-12-29T01:49:00Z",
+  "fetched_at": "2026-12-29T23:31:17Z",
+  "last_success_at": "2026-12-29T23:31:17Z",
   "adapter_version": "0.1.0-alpha.6",
   "record_count": 155,
   "records": [
@@ -35,7 +35,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 7.7,
-        "community_rating_count": 661,
+        "community_rating_count": 662,
         "comment_text": null,
         "api_url": "/api/movie/5Sd0Dw4oPFeRC5uF64tqQ4"
       }
@@ -69,7 +69,7 @@
       "extra": {
         "raw_collection_status": "wishlist",
         "community_rating": 8.0,
-        "community_rating_count": 952,
+        "community_rating_count": 955,
         "comment_text": null,
         "api_url": "/api/movie/0p2zNbJGVlkmWckcdSLhRL"
       }
@@ -261,7 +261,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.0,
-        "community_rating_count": 1422,
+        "community_rating_count": 1423,
         "comment_text": null,
         "api_url": "/api/movie/5VHXvvI05hLkzedOSVa4z2"
       }
@@ -327,7 +327,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.3,
-        "community_rating_count": 2182,
+        "community_rating_count": 2183,
         "comment_text": null,
         "api_url": "/api/movie/2V5JzwI8AsHEqfEYqx0pzY"
       }
@@ -361,7 +361,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.5,
-        "community_rating_count": 1859,
+        "community_rating_count": 1861,
         "comment_text": null,
         "api_url": "/api/movie/1EorKpdrqwhOPLLIeyBSWo"
       }
@@ -395,7 +395,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.1,
-        "community_rating_count": 1480,
+        "community_rating_count": 1481,
         "comment_text": null,
         "api_url": "/api/movie/0L9DTwNiUGCwSn5kIXzWJX"
       }
@@ -427,7 +427,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.5,
-        "community_rating_count": 1647,
+        "community_rating_count": 1648,
         "comment_text": null,
         "api_url": "/api/movie/3P6wROk9oIqMCxD1v4d3hN"
       }
@@ -719,7 +719,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.7,
-        "community_rating_count": 1262,
+        "community_rating_count": 1263,
         "comment_text": null,
         "api_url": "/api/movie/6cDZwOtvGwKV2ywEkPvuMW"
       }
@@ -1231,7 +1231,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.6,
-        "community_rating_count": 65,
+        "community_rating_count": 66,
         "comment_text": null,
         "api_url": "/api/book/0bU1G5QrBqsuarj6tDoiVc"
       }
@@ -1358,8 +1358,8 @@
       "raw_type": "book",
       "extra": {
         "raw_collection_status": "complete",
-        "community_rating": 9.0,
-        "community_rating_count": 23,
+        "community_rating": 9.1,
+        "community_rating_count": 24,
         "comment_text": null,
         "api_url": "/api/book/71TF0dchjEWWQ1VlpXp88g"
       }
@@ -1390,8 +1390,8 @@
       "raw_type": "book",
       "extra": {
         "raw_collection_status": "complete",
-        "community_rating": 8.6,
-        "community_rating_count": 14,
+        "community_rating": 8.7,
+        "community_rating_count": 15,
         "comment_text": null,
         "api_url": "/api/book/2CVjjwzuq2xl1dL2rRawfB"
       }
@@ -2013,7 +2013,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.1,
-        "community_rating_count": 1804,
+        "community_rating_count": 1805,
         "comment_text": null,
         "api_url": "/api/movie/1RX2ikFCBoIpTsQPph7B7I"
       }
@@ -2341,7 +2341,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.0,
-        "community_rating_count": 2309,
+        "community_rating_count": 2310,
         "comment_text": null,
         "api_url": "/api/movie/33LWgbD3AIK7K8wSxAhtTp"
       }
@@ -2507,7 +2507,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.1,
-        "community_rating_count": 1909,
+        "community_rating_count": 1910,
         "comment_text": null,
         "api_url": "/api/movie/0gp4bua6YIKKZyjBqNqCxj"
       }
@@ -2607,7 +2607,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.3,
-        "community_rating_count": 54,
+        "community_rating_count": 55,
         "comment_text": null,
         "api_url": "/api/book/45AU9OkDTcsp6qzMksDJIZ"
       }
@@ -2641,7 +2641,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 7.2,
-        "community_rating_count": 1097,
+        "community_rating_count": 1098,
         "comment_text": null,
         "api_url": "/api/movie/5P5rawCZmazL0NHXI2Hepd"
       }
@@ -2771,7 +2771,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.9,
-        "community_rating_count": 222,
+        "community_rating_count": 223,
         "comment_text": null,
         "api_url": "/api/book/18sVsE1V1Y9snGRjGPBUql"
       }
@@ -3125,7 +3125,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.4,
-        "community_rating_count": 659,
+        "community_rating_count": 660,
         "comment_text": null,
         "api_url": "/api/book/70PvDMdEMCLCv0sKKg56aI"
       }
@@ -3252,8 +3252,8 @@
       "raw_type": "book",
       "extra": {
         "raw_collection_status": "complete",
-        "community_rating": 8.5,
-        "community_rating_count": 258,
+        "community_rating": 8.6,
+        "community_rating_count": 259,
         "comment_text": null,
         "api_url": "/api/book/2hDOKC6Hg84PjyNE6wa0yA"
       }
@@ -3317,7 +3317,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.2,
-        "community_rating_count": 108,
+        "community_rating_count": 109,
         "comment_text": null,
         "api_url": "/api/book/2RRHpLeexFBWvMmnj7UxYa"
       }
@@ -3349,7 +3349,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.2,
-        "community_rating_count": 301,
+        "community_rating_count": 302,
         "comment_text": null,
         "api_url": "/api/book/3KwHhIdb0bYWXc4yC0KlSU"
       }
@@ -3861,7 +3861,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.7,
-        "community_rating_count": 208,
+        "community_rating_count": 209,
         "comment_text": null,
         "api_url": "/api/book/0dx3EfYQ3K5gfrISl7gsKE"
       }
@@ -3957,7 +3957,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.5,
-        "community_rating_count": 830,
+        "community_rating_count": 832,
         "comment_text": null,
         "api_url": "/api/book/5UZ10zBWMqkIVbzdc1zdVG"
       }
@@ -3989,7 +3989,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 9.6,
-        "community_rating_count": 262,
+        "community_rating_count": 263,
         "comment_text": null,
         "api_url": "/api/book/0BlI2YA8p1GddzqkFq8F4k"
       }
@@ -4021,7 +4021,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.7,
-        "community_rating_count": 623,
+        "community_rating_count": 625,
         "comment_text": null,
         "api_url": "/api/book/51bFn01lYsM5uXnOJ9WM3P"
       }
@@ -4439,7 +4439,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.6,
-        "community_rating_count": 2005,
+        "community_rating_count": 2006,
         "comment_text": null,
         "api_url": "/api/movie/25QrAoeMK1MUYpPX7Zbqaf"
       }
@@ -4539,7 +4539,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.8,
-        "community_rating_count": 1576,
+        "community_rating_count": 1577,
         "comment_text": null,
         "api_url": "/api/movie/3SohF1ozWD2KgLfHbMYBSK"
       }
@@ -4571,7 +4571,7 @@
       "extra": {
         "raw_collection_status": "complete",
         "community_rating": 8.9,
-        "community_rating_count": 2252,
+        "community_rating_count": 2253,
         "comment_text": null,
         "api_url": "/api/movie/1QgmUXvlmFRCUuSV6GnJZg"
       }
